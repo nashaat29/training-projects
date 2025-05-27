@@ -1,5 +1,5 @@
-# 📰 AI-Powered News Articles Summarizer 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tVl5cDXqLdaj8_7pP7Np3IhF5cf63YnK?usp=sharing)
+# 📰 AI-Powered News Articles Summarizer [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tVl5cDXqLdaj8_7pP7Np3IhF5cf63YnK?usp=sharing)
+
 *Automated web scraping and multilingual summarization using Mistral-7B*
 
 ![NLP](https://img.shields.io/badge/NLP-8A2BE2?logo=natural-language-processing&logoColor=white)
